@@ -1,0 +1,23 @@
+{
+    "name": "Pangisha – Nyumba za Kupangisha",
+    "short_name": "Pangisha",
+    "description": "Manage tenants, rent, expenses and repairs, and advertise houses and rooms for rent anywhere in Tanzania.",
+    "lang": "sw",
+    "start_url": "/dashboard",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#faf7f3",
+    "theme_color": "#d9541e",
+    "categories": ["business", "finance", "productivity"],
+    "icons": [
+        { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+        { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    ],
+    "shortcuts": [
+        { "name": "Wapangaji / Tenants", "url": "/tenants" },
+        { "name": "Kodi / Rent payments", "url": "/payments" },
+        { "name": "Tafuta nyumba / Find a place", "url": "/" }
+    ]
+}
